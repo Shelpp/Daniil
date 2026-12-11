@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Автобиография - Наплок Даниил</title>
+<style>
+  body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background: #1a1a1a; 
+    color: #e0e0e0; 
+    margin: 0; 
+    padding: 20px; 
+    scroll-behavior: smooth;
+  }
+  .container { 
+    max-width: 800px; 
+    margin: auto; 
+    background: #2d2d2d; 
+    padding: 30px; 
+    border-radius: 15px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
+    border-top: 5px solid #ff6b00; 
+  }
+  
+  h1 { 
+    color: #ff6b00; 
+    text-align: center; 
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  
+  .subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #aaaaaa;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 15px;
+  }
+
+  nav { 
+    text-align: center; 
+    margin-bottom: 30px; 
+    position: sticky;
+    top: 20px;
+    z-index: 100;
+  }
+  nav a { 
+    display: inline-block;
+    margin: 5px; 
+    padding: 8px 15px;
+    text-decoration: none; 
+    background: #1a1a1a;
+    color: #ffffff; 
+    font-weight: bold; 
+    font-size: 14px; 
+    border-radius: 5px; 
+    transition: 0.3s;
+    border: 1px solid #444;
+  }
+  nav a:hover { 
+    background: #ff6b00;
+    border-color: #ff6b00;
+    color: #fff;
+  }
+
+  .section { 
+    margin-top: 30px; 
+    padding: 25px; 
+    background: #383838;
+    border-radius: 10px; 
+    border-left: 4px solid #ff6b00;
+    scroll-margin-top: 100px; 
+  }
+  .section h2 { 
+    color: #ffffff; 
+    font-size: 20px;
+    margin-top: 0;
+  }
+  .section p { 
+    line-height: 1.7; 
+    font-size: 15px; 
+    color: #cccccc;
+  }
+  
+  .section img {
+    max-width: 100%;      
+    max-height: 400px;    
+    width: auto;          
+    display: block;
+    margin: 15px auto;    
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  }
+  
+  marquee { 
+    color: #ffffff; 
+    font-weight: bold;
+    font-size: 15px; 
+    margin: 20px 0; 
+    background: #ff6b00; 
+    padding: 10px;
+    border-radius: 5px;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Наплок Даниил</h1>
+  <div class="subtitle">Группа 108 | Экономический факультет</div>
+
+  <nav>
+    <a href="#home">Главная</a> 
+    <a href="#city">Город</a> 
+    <a href="#school">Школа</a> 
+    <a href="#kubgu">КубГУ</a> 
+    <a href="#hobby">Хобби</a>
+  </nav>
+
+  <div id="home" class="section">
+    <h2>Обо мне</h2>
+    <marquee behavior="scroll" direction="left">Добро пожаловать на персональную страницу!</marquee>
+    <img src="main.jpg" alt="Даниил">
+    <p>Меня зовут Даниил. Я студент КубГУ. Этот сайт создан для того, чтобы рассказать о моей жизни, увлечениях и планах. Выбирайте раздел в меню, чтобы узнать больше.</p>
+  </div>
+
+  <div id="city" class="section">
+    <h2>Мой родной поселок — Энем</h2>
+    <marquee behavior="alternate">Энем — уютный уголок Адыгеи!</marquee>
+    <img src="city.jpg" alt="Энем">
+    <p>Я родился и вырос в поселке Энем. Это небольшой, но очень уютный поселок в Республике Адыгея. Здесь спокойная и размеренная жизнь, много зелени и добрые люди. Я с теплотой вспоминаю свое детство, проведенное здесь.</p>
+  </div>
+
+  <div id="school" class="section">
+    <h2>Мои школьные годы</h2>
+    <marquee behavior="scroll" direction="right">Школа — это бесценный опыт!</marquee>
+    <img src="school.jpg" alt="Школа">
+    <p>Я учился в СОШ № 2 в поселке Энем. Школьные годы дали мне много знаний и верных друзей. Я до сих пор вспоминаю это время с теплотой и благодарностью к учителям. Именно в школе я научился ставить цели и добиваться их.</p>
+  </div>
+
+  <div id="kubgu" class="section">
+    <h2>Я в КубГУ!</h2>
+    <marquee behavior="alternate">Университет — это старт в большую жизнь!</marquee>
+    <img src="kubgu.jpg" alt="Университет">
+    <p>Сейчас я учусь в КубГУ на экономическом факультете по направлению «Менеджмент». Мне нравится здешняя атмосфера, интересные лекции и возможность развиваться. В будущем я планирую стать грамотным специалистом в сфере управления.</p>
+  </div>
+
+  <div id="hobby" class="section">
+    <h2>Мое хобби</h2>
+    <marquee behavior="scroll" direction="left">В здоровом теле — здоровый дух!</marquee>
+    <img src="hobby.jpg" alt="Хобби">
+    <p>В свободное время я увлекаюсь компьютерными играми и активно занимаюсь в тренажерном зале. Игры помогают мне расслабиться и отвлечься от учебы, а спорт держит меня в тонусе, развивает дисциплину и силу воли. Это отличный баланс между умственным и физическим развитием.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
